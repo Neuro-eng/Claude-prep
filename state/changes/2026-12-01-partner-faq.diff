@@ -1,0 +1,15 @@
+--- previous
++++ current
+@@ -60,3 +60,3 @@
+ View the guide (PDF) →
+-Browse by topic Program overview 4 Eligibility and access 7 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 8 Results and scoring 4 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
++Browse by topic Program overview 4 Eligibility and access 8 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 8 Results and scoring 4 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
+ No questions match
+@@ -87,2 +87,7 @@
+ Questions? Email certifications-support@anthropic.com.
++Can I buy an exam on Pearson from my country? ​
++Not from every country. Pearson can’t process payments from the locations below, so exams can’t be purchased there.
++Pearson can’t process payments in these countries: Afghanistan, Bangladesh, Benin, Cameroon, Gambia, Ghana, Lebanon, Nigeria, Pakistan, Senegal, Tanzania, Togo and Uganda.
++Neither Pearson nor Worldline, Pearson’s payment processor, processes transactions in these comprehensively sanctioned locations: Cuba, Iran, North Korea, and the Crimea, Donetsk, Kherson, Luhansk and Zaporizhzhia regions of Ukraine.
++There is currently no alternative way to pay or register from these locations.
+ How do I get access? ​
