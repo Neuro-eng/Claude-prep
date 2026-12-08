@@ -1,0 +1,33 @@
+--- previous
++++ current
+@@ -60,3 +60,3 @@
+ View the guide (PDF) →
+-Browse by topic Program overview 4 Eligibility and access 8 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 8 Results and scoring 4 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
++Browse by topic Program overview 4 Eligibility and access 8 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 8 Results and scoring 4 Result review and badge timing 1 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
+ No questions match
+@@ -131,3 +131,6 @@
+ What's the exam format and length? ​
+-All Claude certification exams use multiple choice and scenario-based multiple response questions. You have 120 minutes to answer them. Plan for about 135 minutes of total seat time, which includes check-in, instructions, and a brief post-exam survey.
++All Claude certification exams use scenario-based multiple choice questions only. The number of questions depends on the exam:
++Claude Certified Associate – Foundations, Developer – Foundations, Developer – Professional and Architect – Professional: 70 questions (60 scored, 10 unscored)
++Claude Certified Architect – Foundations: 60 questions
++You have 120 minutes to answer them. Plan for about 135 minutes of total seat time, which includes check-in, instructions, and a brief post-exam survey.
+ What are the technical requirements for online proctoring? ​
+@@ -235,3 +238,3 @@
+ When and how do I get my results? ​
+-You'll see your score on screen at the end of your exam, whether you test online or at a test center; test center candidates also receive a printed score report. If you pass, you'll receive an email from Credly to claim your badge — this usually arrives within minutes for online proctored exams and takes a little longer for test center exams.
++You'll see your score on screen at the end of your exam, whether you test online or at a test center; test center candidates also receive a printed score report. If you pass, you'll receive an email from Credly to claim your badge once your result clears a routine security review. See I passed my exam, but I haven't received my Credly badge. Why?
+ How is the exam scored, and what's the passing bar? ​
+@@ -246,2 +249,7 @@
+ Note: Receipts and exam history are also in your Pearson account. Score reports for exams taken before June 30, 2026 on ProctorFree are no longer available.
++Result review and badge timing
++I passed my exam, but I haven't received my Credly badge. Why? ​
++All exam results go through a routine security review by Pearson and Anthropic. A “Passed” on your score report isn't final until that review is complete, and your Credly badge is issued after the review finishes. Timing varies, and you don't need to do anything in the meantime.
++Once your badge is issued, Credly will email you at the address you used to register for the exam. Check your spam or junk folder as well as your inbox.
++Note: We can't share details about the status of an individual review. Pearson and Anthropic reserve the right to investigate any exam and to invalidate a score at any time if exam policy violations are found.
+ Retakes and recertification
+@@ -259,3 +267,3 @@
+ What do I get when I pass? ​
+-You earn the credential and receive an email from Credly, our digital badging platform, inviting you to accept your badge. Once you accept it, you can share it on LinkedIn or anywhere else.
++Once your result clears a routine security review, you earn the credential and receive an email from Credly, our digital badging platform, inviting you to accept your badge. After you accept it, you can share it on LinkedIn or anywhere else. If you haven't received your badge yet, see I passed my exam, but I haven't received my Credly badge. Why?
+ You can also download a PDF of your certificate from your Credly account. If you need help, see Credly's support article on downloading and printing your certificate.
