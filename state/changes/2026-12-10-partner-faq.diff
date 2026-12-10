@@ -1,0 +1,79 @@
+--- previous
++++ current
+@@ -60,3 +60,3 @@
+ View the guide (PDF) →
+-Browse by topic Program overview 4 Eligibility and access 8 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 8 Results and scoring 4 Result review and badge timing 1 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
++Browse by topic Program overview 4 Eligibility and access 8 Moving to single sign-on 3 Registering, scheduling, and taking the exam 16 Exam profile name changes and corrections 5 Pricing and payment 11 Results and scoring 4 Result review and badge timing 1 Retakes and recertification 5 Credentials and badges 2 Moving to Pearson 4 Accommodations 2 No Shows 1 Appeals 1 Support 1 Exam content and prep 4 SME network 1
+ No questions match
+@@ -105,3 +105,3 @@
+ I have a voucher from Anthropic that has expired. ​
+-Email certifications-support@anthropic.com.
++Email certifications-support@anthropic.com. If your organization bought the voucher, contact the person who gave it to you.
+ Registering, scheduling, and taking the exam
+@@ -149,2 +149,3 @@
+ Your price is locked when you schedule, including any partner discount. Rescheduling keeps that price, so if you scheduled with a 100% discount you can reschedule without paying.
++If you paid with a voucher: If you cancel at least 48 hours before your exam, you can use your voucher again until it expires.
+ Cancelling removes your appointment. If you paid at Pearson's checkout, your refund starts automatically and takes 7 to 10 business days. If your exam was free with a discount, there's nothing to refund. If you paid through Anthropic Partner Academy before 8am PT on November 12, 2026, Anthropic refunds your payment after you cancel, which can take a few extra days. If your refund hasn't arrived after 10 days, email certifications-support@anthropic.com from the address used for the purchase.
+@@ -216,3 +217,3 @@
+ Are there discounts? ​
+-Discounts follow your organization's Claude Partner Network tier. Registered-tier partners pay full price. Select, Preferred, and Global Premier partners receive 50% off, applied automatically at checkout on Pearson's site. Through December 31, 2026, Global Premier partners receive a 100% discount on all certification exams; after that date, the standard 50% discount applies.
++Discounts follow your organization's Claude Partner Network tier. Registered and Certified tier partners pay full price. Select, Preferred, and Global Premier partners receive 50% off, applied automatically at checkout on Pearson's site. Through December 31, 2026, Global Premier partners receive a 100% discount on all certification exams; after that date, the standard 50% discount applies.
+ Your discount applies when you schedule your exam, so schedule before your discount ends to keep it. For registrations made after November 12, 2026, cancelling an exam releases your locked price, so if you book again after your discount ends, you'll pay the price in effect at that time. Rescheduling keeps your price.
+@@ -221,3 +222,3 @@
+ How do I pay? ​
+-Since November 12, 2026, you pay at checkout on Pearson's site when you schedule your exam, not on Anthropic Partner Academy. Sign in to Partner Academy, select Register, and you'll go straight to Pearson. Your partner discount, if you have one, is applied automatically. The price, including any discount, is locked when you schedule, and rescheduling keeps that price.
++Since November 12, 2026, you pay at checkout on Pearson's site when you schedule your exam, not on Anthropic Partner Academy. Sign in to Partner Academy, select Register, and you'll go straight to Pearson. Your partner discount, if you have one, is applied automatically. If you have a voucher, enter the code at checkout. The price, including any discount, is locked when you schedule, and rescheduling keeps that price.
+ If you paid through Anthropic Partner Academy before 8am PT on November 12, 2026, you won't be charged again. See “I already paid but haven't booked. Will I pay again?” below.
+@@ -226,6 +227,21 @@
+ Can we buy in bulk or consolidate billing for our team? ​
+-Not yet. A voucher storefront — where partners can buy vouchers for their organization with discounts applied and track usage in one place — is in progress. Details will be shared when it's ready.
++Yes. Partner organizations can buy exam vouchers for their teams in the Pearson voucher store. Each voucher covers one attempt at the exam named on it, and must be used (registered and taken) before its expiration date. Vouchers expire roughly one year from when they are purchased.
++Which voucher should we buy? ​
++It depends on your partner tier. Select, Preferred and Global Premier partners buy 50% off vouchers, and your partner discount covers the other half at exam checkout. Registered and Certified partners buy 100% off vouchers. Through December 31, 2026, Global Premier partners don’t need vouchers.
++How do I use a voucher? ​
++Sign in to Partner Academy with your company email, open the exam named on your voucher and click Register. Continue to Pearson, choose a date and time, and enter your code at checkout. The total should be $0. If it isn’t, don’t check out. Email certifications-support@anthropic.com with a screenshot.
++How do we manage vouchers for our team? ​
++Pearson’s Skilling Asset Manager lets you assign vouchers, track their use and take back unused ones. It’s most useful if you’re buying more than about 20 vouchers. To get access:
++Create an account at https://anthropic.pearson.com.
++Email anthropicstoresupport@pearson.com and ask for Skilling Asset Manager access. Include the email addresses that need access and any orders you’d like added.
++Pearson will turn on your access within 2 business days.
++Once you have access:
++Sign in at https://anthropic.pearson.com.
++Go to My Account.
++Click Skilling Asset Manager in the sidebar menu.
++Read the quick start guide.
+ How do I get a receipt or invoice? ​
+ Pearson emails a receipt when you purchase. To get another copy, you’ll need to log in to your Pearson account through Partner Academy. Click “Go to my Pearson account” on your certification page in Partner Academy, then go to your receipts in your Pearson portal and click Resend.
+-We're unable to provide VAT invoices or customized invoices or receipts. For questions about a receipt from a Pearson purchase, contact Pearson support. For a purchase made through Anthropic Partner Academy, email certifications-support@anthropic.com.
++For exams paid for at Pearson's checkout or through Anthropic Partner Academy, we're unable to provide VAT invoices or customized invoices or receipts. For questions about a receipt from a Pearson purchase, contact Pearson support. For a purchase made through Anthropic Partner Academy, email certifications-support@anthropic.com.
++For voucher store orders, invoices are in your store account and can include your company name, PO number and tax ID.
+ Did exam prices change? ​
+@@ -233,3 +249,3 @@
+ My partner discount isn't showing at checkout. Why? ​
+-Select, Preferred, and Global Premier partners receive 50% off, applied automatically at Pearson checkout. Through December 31, 2026, Global Premier partners receive a 100% discount on all exams.
++Select, Preferred, and Global Premier partners receive 50% off, applied automatically at Pearson checkout. Through December 31, 2026, Global Premier partners receive a 100% discount on all exams. With a 50% off voucher, your partner discount must also apply for the total to be $0.
+ If the total at checkout looks wrong, don't check out. Log out of Partner Academy, log back in, and try registering again. If the price is still wrong, email certifications-support@anthropic.com with a screenshot of what you see at checkout.
+@@ -258,3 +274,3 @@
+ How much does a retake cost? ​
+-A retake is the full exam fee. Your partner tier discount applies to retakes.
++A retake is the full exam fee. Your partner tier discount applies to retakes. Each voucher covers one attempt.
+ How do I retake an exam? ​
+@@ -296,3 +312,3 @@
+ What happens if I don't show up for my scheduled exam appointment (No Show)? ​
+-If you don't show up for your appointment, you forfeit the exam fee. To take the exam again, you'll need to purchase a new attempt: click Register on your certification page, confirm your exam and profile, then select Continue to Pearson to book and pay.
++If you don't show up for your appointment, you forfeit the exam fee. To take the exam again, you'll need to purchase a new attempt: click Register on your certification page, confirm your exam and profile, then select Continue to Pearson to book and pay. If you used a voucher, it can’t be used again.
+ Appeals
+@@ -310,2 +326,3 @@
+ Name is locked or wrong, or your profile won't save
++Total isn't $0 with a voucher, or a partner discount is missing
+ A refund that hasn't arrived 10 days after you cancelled, for a payment made through Partner Academy before 8am PT on November 12, 2026
+@@ -317,5 +334,8 @@
+ Missed or interrupted exam
+-Vouchers
++Trouble scheduling with a voucher
+ Any other checkout problem at Pearson, or a refund for a payment made on or after November 12, 2026
+ Keep your case number. If you still need help after Pearson has fully reviewed your case, email Claude Certification Support with that number.
++Pearson voucher store supportanthropicstoresupport@pearson.com
++Voucher store accounts, orders, invoices and refunds
++Voucher code rejected at exam checkout: contact the person who gave you the voucher, who can contact store support
+ Credly supportsupport.credly.com
