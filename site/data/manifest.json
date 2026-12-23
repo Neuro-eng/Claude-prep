@@ -2,6 +2,13 @@
   "version": "1.0.8",
   "changelog": [
     {
+      "date": "2026-12-23T09:59Z",
+      "version": "1.0.8",
+      "type": "source",
+      "text": "Change detected on “Claude models overview”. Review exam guide / notes.",
+      "source": "https://docs.claude.com/en/docs/about-claude/models"
+    },
+    {
       "date": "2026-12-22T10:13Z",
       "version": "1.0.8",
       "type": "source",
@@ -181,7 +188,7 @@
       "id": "anthropic-news",
       "name": "Anthropic news",
       "url": "https://www.anthropic.com/news",
-      "last_checked": "2026-12-22T10:13Z",
+      "last_checked": "2026-12-23T09:59Z",
       "status": "unchanged",
       "hash": "e3b0c44298fc",
       "last_changed": "2026-11-13T10:58Z"
@@ -190,7 +197,7 @@
       "id": "partner-certifications",
       "name": "Partner Academy: Certifications",
       "url": "https://anthropic-partners.skilljar.com/page/partner-certifications",
-      "last_checked": "2026-12-22T10:13Z",
+      "last_checked": "2026-12-23T09:59Z",
       "status": "unchanged",
       "hash": "e490fa7939e5",
       "last_changed": "2026-11-13T10:58Z"
@@ -199,7 +206,7 @@
       "id": "partner-faq",
       "name": "Partner Academy: Certification FAQ",
       "url": "https://anthropic-partners.skilljar.com/page/faq-certifications",
-      "last_checked": "2026-12-22T10:13Z",
+      "last_checked": "2026-12-23T09:59Z",
       "status": "unchanged",
       "hash": "530802665c13",
       "last_changed": "2026-12-18T09:36Z"
@@ -208,7 +215,7 @@
       "id": "partner-eligibility",
       "name": "Partner Academy: Eligibility",
       "url": "https://anthropic-partners.skilljar.com/page/certification-eligibility",
-      "last_checked": "2026-12-22T10:13Z",
+      "last_checked": "2026-12-23T09:59Z",
       "status": "unchanged",
       "hash": "b6cc6c649930",
       "last_changed": "2026-11-13T10:58Z"
@@ -217,10 +224,10 @@
       "id": "claude-models",
       "name": "Claude models overview",
       "url": "https://docs.claude.com/en/docs/about-claude/models",
-      "last_checked": "2026-12-22T10:13Z",
+      "last_checked": "2026-12-23T09:59Z",
       "status": "changed",
-      "hash": "da1bba084a02",
-      "last_changed": "2026-12-22T10:13Z"
+      "hash": "e6282d1311ba",
+      "last_changed": "2026-12-23T09:59Z"
     }
   ],
   "content_hash": "ccd118e9bcc4",
@@ -234,5 +241,5 @@
     "content_change": "2026-12-07",
     "deadline": "2026-12-11"
   },
-  "last_checked": "2026-12-22T10:13Z"
+  "last_checked": "2026-12-23T09:59Z"
 }
