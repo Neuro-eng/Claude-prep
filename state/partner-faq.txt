@@ -370,6 +370,6 @@ You can request deletion of your learning activity by emailing academy-support@a
 Do I need an Anthropic account to access the learning content?
 No, you don't need an Anthropic account to access this learning content. The course is hosted on Skilljar and only requires a Skilljar account for access. However, if you want to use Claude AI services after completing the course, you would need to create a separate Anthropic account at claude.ai.
 © 2026 Anthropic PBC
-© 2026
+© 2027
 powered by
 (opens in new tab)
